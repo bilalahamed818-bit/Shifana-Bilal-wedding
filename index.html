@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="theme-color" content="#0b2b25">
 <meta name="description" content="Wedding invitation of Ahamed Bilal and Shifana Begum — 27 December 2026 at Jamal Palace.">
-<meta property="og:title" content="Bilal & Shifana — Nikah Invitation">
+<meta property="og:title" content="Bilal &amp; Shifana — Nikah Invitation">
 <meta property="og:description" content="27 December 2026 · 11:30 AM onwards · Jamal Palace">
 <meta property="og:type" content="website">
-<title>Bilal & Shifana | Nikah Invitation</title>
+<title>Bilal &amp; Shifana | Nikah Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Catamaran:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Marcellus&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&amp;family=Catamaran:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
 :root{--green:#7a5234;--green2:#8a6240;--green3:#5c3c24;--ivory:#fbf3e8;--cream:#f3e6d4;--ink:#4a3826;--gold:#c08a4e;--gold2:#dcae6e;--muted:#8d7a63;--line:rgba(192,138,78,.4);
   --font-display:'Marcellus',Georgia,'Times New Roman',serif;
@@ -298,7 +298,8 @@ html.env-lock .hero-card,html.env-lock .hero-card>*{animation-play-state:paused}
 .verse-section{overflow:hidden}.verse-section .container{position:relative;z-index:1}.verse-quote{max-width:680px;margin:6px auto 0;font:italic 23px/1.85 var(--font-body);color:#5a4230}.verse-citation{margin-top:18px;font-size:11px;letter-spacing:.18em;color:#9c6b3a;text-transform:uppercase}
 
 .crescent{color:#9b7743;margin-bottom:25px;display:flex;justify-content:center}.crescent svg{width:44px;height:44px;animation:crescentGlow 3.6s ease-in-out infinite;animation-play-state:paused}
-@keyframes crescentGlow{0%,100%{filter:drop-shadow(0 0 4px rgba(228,201,130,.2))}50%{filter:drop-shadow(0 0 12px rgba(228,201,130,.55))}}
+@keyframes crescentGlow{0%,100%{opacity:.78}50%{opacity:1}}
+.crescent svg,.arch-top svg,.preloader-crescent svg,.mosque-mark svg{filter:drop-shadow(0 0 6px rgba(228,201,130,.4))}
 /* These decorative animations only run while their section is actually on screen —
    otherwise WebKit keeps compositing dozens of filter/mask animations at once for
    the entire session regardless of scroll position, which is unnecessary render load. */
@@ -406,6 +407,24 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 @media(hover:hover) and (pointer:fine){.hero{perspective:1200px}.hero-card{transition:transform .25s ease}}
 
 @media(prefers-reduced-motion:reduce){.gold-dust-layer,.preloader-ring,.dust-mote{display:none!important}.preloader{transition:none!important}}
+/* -------- Zoom / narrow-screen safety -------- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+h1,h2,h3,h4,p,.tl-item,.map-btn,.action-btn{overflow-wrap:break-word;word-wrap:break-word}
+.map-btn,.action-btn{max-width:100%;white-space:normal}
+img,svg,iframe{max-width:100%}
+@media(max-width:560px){
+  .timeline{max-width:100%;padding-left:6px}
+  .timeline:before{left:11px;transform:none}
+  .tl-item,.tl-item:nth-child(even){width:100%;margin-left:0;padding:0 0 34px 36px;text-align:left}
+  .tl-item:before,.tl-item:nth-child(even):before{left:6px;right:auto}
+}
+@media(max-width:480px){
+  .hero{padding:76px 0 40px}
+}
+/* -------- Zoom mode: switch off heavy continuous effects so zooming never crashes the page -------- */
+html.zoomed .mandala svg,html.zoomed .bg-canvas .drift svg,html.zoomed .bokeh-orb,html.zoomed .ambient-star,html.zoomed .dust-mote,html.zoomed .shimmer-gold,html.zoomed .shimmer-gold-dark,html.zoomed .crescent svg,html.zoomed .arch-top svg,html.zoomed .ornament,html.zoomed .gold-divider i,html.zoomed .card-connector .bead,html.zoomed .open-btn{animation:none!important}
+html.zoomed .gold-dust-layer,html.zoomed .bokeh-orb,html.zoomed .ambient-star,html.zoomed .mandala,html.zoomed .bg-canvas .drift{display:none!important}
+html.zoomed .crescent svg,html.zoomed .arch-top svg,html.zoomed .mosque-mark svg{filter:none!important}
 </style>
 </head>
 <body>
@@ -423,8 +442,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
     </g>
     <!-- Crescent + star (mosque / celebration mark) -->
     <g id="crescentStar">
-      <path d="M27 6 A21 21 0 1 0 27 44 A16.5 16.5 0 1 1 27 6 Z" fill="currentColor"/>
-      <path d="M40 12 l1.6 3.5 3.7 0.5 -2.7 2.6 0.7 3.7 -3.3 -1.8 -3.3 1.8 0.7 -3.7 -2.7 -2.6 3.7 -0.5 Z" fill="currentColor"/>
+      <g transform="translate(2.3 0)" fill="currentColor">
+        <path d="M30.24 10.52 A18 18 0 1 0 37.14 38.13 A14.5 14.5 0 1 1 30.24 10.52 Z"/>
+        <path d="M39.00 18.90 L40.35 22.64 L44.33 22.77 L41.19 25.21 L42.29 29.03 L39.00 26.80 L35.71 29.03 L36.81 25.21 L33.67 22.77 L37.65 22.64 Z"/>
+      </g>
     </g>
     <!-- Nine-point Islamic star tessellation tile (for mandala) -->
     <g id="starTile">
@@ -490,7 +511,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="18" cy="5" r="2.4"/><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="19" r="2.4"/><path d="M8.2 10.8 15.8 6.2M8.2 13.2 15.8 17.8"/></svg>
       <span data-ta="அழைப்பிதழைப் பகிரவும்">Share Invitation</span>
     </button>
-    <a class="fab-item" id="fabMap" href="https://www.google.com/maps/search/?api=1&query=Jamal%20Palace%2C%2019%20Palaniappan%20Street%2C%20Periyar%20Nagar%2C%20Nagalkeni%2C%20Pallavaram%2C%20Chennai%2C%20Tamil%20Nadu%20600044" target="_blank" rel="noopener noreferrer">
+    <a class="fab-item" id="fabMap" href="https://www.google.com/maps/search/?api=1&amp;query=Jamal%20Palace%2C%2019%20Palaniappan%20Street%2C%20Periyar%20Nagar%2C%20Nagalkeni%2C%20Pallavaram%2C%20Chennai%2C%20Tamil%20Nadu%20600044" target="_blank" rel="noopener noreferrer">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
       <span data-ta="வழி காட்டு">View Venue</span>
     </a>
@@ -697,13 +718,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
         <p>27 December 2026 · 11:30 AM onwards<br><span class="venue-lunch" data-ta="தொடர்ந்து மதிய உணவு">Followed by Lunch</span></p>
         <div class="gold-divider"><span></span><i>✦</i><span></span></div>
         <div class="map-embed" id="mapEmbed">
-          <iframe id="mapFrame" src="about:blank" data-src="https://www.google.com/maps?q=Jamal%20Palace%2C%2019%20Palaniappan%20Street%2C%20Periyar%20Nagar%2C%20Nagalkeni%2C%20Pallavaram%2C%20Chennai%2C%20Tamil%20Nadu%20600044&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to Jamal Palace, Pallavaram, Chennai" aria-label="Map to Jamal Palace, Pallavaram, Chennai" tabindex="-1"></iframe>
+          <iframe id="mapFrame" src="about:blank" data-src="https://www.google.com/maps?q=Jamal%20Palace%2C%2019%20Palaniappan%20Street%2C%20Periyar%20Nagar%2C%20Nagalkeni%2C%20Pallavaram%2C%20Chennai%2C%20Tamil%20Nadu%20600044&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to Jamal Palace, Pallavaram, Chennai" aria-label="Map to Jamal Palace, Pallavaram, Chennai" tabindex="-1"></iframe>
           <button type="button" class="map-tap-veil" id="mapTapVeil">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
             <span data-ta="வரைபடத்துடன் தொடர்பு கொள்ள தட்டவும்">Tap to interact with the map</span>
           </button>
         </div>
-        <a class="map-btn map-btn-main" href="https://www.google.com/maps/search/?api=1&query=Jamal%20Palace%2C%2019%20Palaniappan%20Street%2C%20Periyar%20Nagar%2C%20Nagalkeni%2C%20Pallavaram%2C%20Chennai%2C%20Tamil%20Nadu%20600044" target="_blank" rel="noopener noreferrer">
+        <a class="map-btn map-btn-main" href="https://www.google.com/maps/search/?api=1&amp;query=Jamal%20Palace%2C%2019%20Palaniappan%20Street%2C%20Periyar%20Nagar%2C%20Nagalkeni%2C%20Pallavaram%2C%20Chennai%2C%20Tamil%20Nadu%20600044" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
           <span data-ta="வழி காட்டு">Get Directions</span>
         </a>
@@ -768,6 +789,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
+(function(){
+  var vv=window.visualViewport,baseDpr=window.devicePixelRatio||1,root=document.documentElement;
+  function check(){
+    var scale=vv?vv.scale:1,dpr=(window.devicePixelRatio||1)/baseDpr;
+    var zoomed=scale>1.02||dpr>1.25;
+    root.classList.toggle("zoomed",zoomed);
+  }
+  if(vv){vv.addEventListener("resize",check);}
+  window.addEventListener("resize",check);
+  check();
+})();
 (function(){
 "use strict";
 
