@@ -72,7 +72,10 @@
 .gold-divider i{font-style:normal;color:var(--gold2);font-size:11px;animation:crescentGlow 3.6s ease-in-out infinite;animation-play-state:paused}
 .tiny-rule{width:42px;height:1px;background:var(--gold);margin:25px auto}.celebrate{font-size:9px;letter-spacing:.27em;color:#cfc5b5}
 h1,h2,h3,.couple-script,.final-names{font-family:var(--font-display);font-weight:400}h1{font-size:clamp(45px,8vw,82px);line-height:.86;letter-spacing:-.04em;margin:30px 0 0}h1 span{display:block}.hero-card h1 em{display:block;font-size:.34em;font-style:italic;color:var(--gold2);margin:18px 0;line-height:.6;font-family:var(--font-body)}
-h1 .name-qualif{display:block;font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#a99a80;margin-top:8px;font-weight:400}
+h1 .name-qualif{display:block;font-family:Arial,Helvetica,sans-serif;font-size:18px;letter-spacing:.3em;text-transform:uppercase;color:#a99a80;margin-top:8px;font-weight:400}
+h1 .name-qualif.qualif-be{font-size:22px;margin-top:6px}
+h1 .name-qualif .mtech-bar{display:inline-block;position:relative;padding-top:6px;margin-right:-.3em}
+h1 .name-qualif .mtech-bar::before{content:"";position:absolute;top:0;left:0;right:.3em;height:1.5px;background:currentColor}
 .hero-date{font-size:10px;letter-spacing:.25em;color:#ded5c8;margin-top:35px}
 .open-btn{margin-top:38px;background:transparent;color:var(--gold2);border:1px solid var(--gold);padding:15px 27px;text-transform:uppercase;letter-spacing:.2em;font-size:9px;cursor:pointer;transition:.3s;position:relative;animation:btnPulse 3.4s ease-in-out infinite;min-height:44px}
 .open-btn:hover,.map-btn:hover,.action-btn:hover{background:var(--gold);color:#3d2a18;box-shadow:0 0 25px rgba(192,138,78,.28)}
@@ -520,7 +523,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
     <div class="eyebrow spaced" data-ta="அன்புடன் அழைக்கிறோம்">You are cordially invited</div>
     <div class="tiny-rule"></div>
     <div class="celebrate" data-ta="நிக்காஹ் விழாவிற்கு">TO CELEBRATE THE NIKAH OF</div>
-    <h1><span class="shimmer-gold-dark">Ahamed Bilal</span><span class="name-qualif">B.E.</span><em>&amp;</em><span class="shimmer-gold-dark">Shifana Begum</span><span class="name-qualif">B.Tech.</span></h1>
+    <h1><span class="shimmer-gold-dark">Ahamed Bilal</span><span class="name-qualif qualif-be">B.E.</span><em>&amp;</em><span class="shimmer-gold-dark">Shifana Begum</span><span class="name-qualif"><span class="mtech-bar">M.Tech.</span></span></h1>
     <div class="hero-date">SUNDAY · 27 DECEMBER 2026 · 11:30 AM ONWARDS</div>
     <button class="open-btn" id="openInvitation"><span data-ta="அழைப்பிதழைத் திறக்க">Open Invitation</span> <span>↓</span></button>
   </div>
